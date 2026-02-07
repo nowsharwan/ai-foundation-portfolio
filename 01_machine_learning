@@ -1,0 +1,23 @@
+# Machine Learning
+
+This directory contains a collection of machine learning projects,
+ranging from classical algorithms to applied problem-solving,
+implemented both from scratch and using standard libraries.
+
+## Coverage
+This section includes, but is not limited to:
+
+- Supervised Learning
+  - Linear & Polynomial Regression
+  - Logistic Regression
+  - KNN, SVM, Decision Trees
+- Unsupervised Learning
+  - K-Means, Hierarchical Clustering
+  - Dimensionality Reduction (PCA)
+- Model Evaluation & Validation
+  - Train/Test Split
+  - Cross-Validation
+  - Bias–Variance Analysis
+- Feature Engineering & Preprocessing
+  - Scaling, Encoding
+  - Feature Selection
